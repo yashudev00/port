@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic typography enhancements */
+h1,h2,h3 { @apply font-semibold text-zinc-900; }
+p { @apply text-zinc-700 leading-relaxed; }
+
+/* Reusable container */
+.container-max { @apply max-w-6xl mx-auto px-4; }
